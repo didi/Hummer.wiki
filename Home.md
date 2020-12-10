@@ -24,7 +24,7 @@ Hummer 整体的架构设计，请参见 [Hummer 架构设计](架构设计)。
 
 ## 关于我们
 - Github 地址：https://github.com/didi/Hummer
-- 欢迎加入【Hummer&Tenon交流群】(851327307)，有任何 Hummer 使用上的问题和建议，都可以在群里直接反馈，我们会第一时间跟进。
+- 欢迎加入我们的 QQ 交流群【Hummer&Tenon交流群】(851327307)，有任何 Hummer 使用上的问题和建议，都可以在群里直接反馈，我们会第一时间跟进。
 <div style="height: 200px">    
  <img src="https://pt-starimg.didistatic.com/static/starimg/img/rvyykc2JhS1607601681131.png" height = "200" alt="QQ 交流群" />
 </div>
